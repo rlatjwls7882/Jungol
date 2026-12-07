@@ -1,0 +1,5 @@
+n=int(input())
+op=input()
+m=int(input())
+if op=="*": print(n*m)
+else: print(n+m)
